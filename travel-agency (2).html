@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Тур-агентство «Путешествие»</title>
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #f0f8ff;
+  color: #333;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+img {
+  object-fit: contain;
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+}
+html { scroll-behavior: smooth; }
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0077b6;
+  color: white;
+  padding: 15px 20px;
+}
+.logo { font-size: 24px; font-weight: bold; }
+nav { display: flex; gap: 20px; }
+nav a:hover { color: #90e0ef; }
+nav a:active { color: #ff9d00; }
+section { padding: 40px 20px; max-width: 1000px; margin: 0 auto; }
+h1 { font-size: 40px; }
+h2 { text-align: center; color: #0077b6; }
+.hero { text-align: center; background: #caf0f8; max-width: 100%; }
+.plane { font-size: 80px; }
+.btn {
+  display: inline-block;
+  background: #0077b6;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 8px;
+  margin-top: 15px;
+}
+.btn:hover { background: #0096c7; }
+.btn:active { background: #023e8a; }
+.about-box { display: flex; gap: 30px; align-items: center; }
+.about-box div { flex: 1; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.card:hover { background: #e0f2fe; }
+.card .icon { font-size: 40px; }
+.price { color: #0077b6; font-weight: bold; font-size: 20px; }
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+footer {
+  background: #0077b6;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+@media (max-width: 768px) {
+  header { flex-direction: column; gap: 10px; }
+  .grid { grid-template-columns: repeat(2, 1fr); }
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+  .about-box { flex-direction: column; }
+  h1 { font-size: 30px; }
+}
+@media (max-width: 480px) {
+  .grid { grid-template-columns: 1fr; }
+  .gallery-grid { grid-template-columns: 1fr; }
+  nav { flex-wrap: wrap; justify-content: center; }
+  h1 { font-size: 26px; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">✈️ Тур-агентство «Путешествие»</div>
+  <nav>
+    <a href="#home">Главная</a>
+    <a href="#about">О нас</a>
+    <a href="#gallery">Галерея</a>
+  </nav>
+</header>
+<section id="home" class="hero">
+  <div class="plane">✈️</div>
+  <h1>Отдых вашей мечты</h1>
+  <p>Подберем тур в любую страну: пляж, горы, экскурсии. Работаем с 2015 года.</p>
+  <a href="#about" class="btn">Подробнее</a>
+</section>
+<section id="about">
+  <h2>О нас</h2>
+  <div class="about-box">
+    <div>
+      <p>Мы — тур-агентство. Помогаем выбрать тур, бронируем отели и билеты.</p>
+      <p>Работаем только с проверенными отелями и авиакомпаниями.</p>
+    </div>
+    <div>
+      <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%' height='100%' fill='%2390e0ef'/><text x='50%' y='55%' font-size='100' text-anchor='middle'>🏖️</text></svg>" alt="Пляж">
+    </div>
+  </div>
+</section>
+<section>
+  <h2>Популярные туры</h2>
+  <div class="grid">
+    <div class="card"><div class="icon">🏖️</div><h3>Турция</h3><p>Пляж, море, отель 5 звезд, 7 ночей.</p><p class="price">от 499 €</p></div>
+    <div class="card"><div class="icon">🏔️</div><h3>Альпы</h3><p>Горы, лыжи, 5 ночей.</p><p class="price">от 649 €</p></div>
+    <div class="card"><div class="icon">🏛️</div><h3>Италия</h3><p>Рим, Венеция, экскурсии, 6 ночей.</p><p class="price">от 799 €</p></div>
+    <div class="card"><div class="icon">🌴</div><h3>Египет</h3><p>Красное море, дайвинг, 7 ночей.</p><p class="price">от 549 €</p></div>
+    <div class="card"><div class="icon">🇫🇷</div><h3>Франция</h3><p>Париж, 4 ночи.</p><p class="price">от 699 €</p></div>
+    <div class="card"><div class="icon">🇪🇸</div><h3>Испания</h3><p>Барселона, море, 7 ночей.</p><p class="price">от 599 €</p></div>
+  </div>
+</section>
+<section id="gallery">
+  <h2>Галерея</h2>
+  <div class="gallery-grid">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%' height='100%' fill='%23caf0f8'/><text x='50%' y='55%' font-size='90' text-anchor='middle'>🏖️</text></svg>" alt="Пляж">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%' height='100%' fill='%23ade8f4'/><text x='50%' y='55%' font-size='90' text-anchor='middle'>🏔️</text></svg>" alt="Горы">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%' height='100%' fill='%2390e0ef'/><text x='50%' y='55%' font-size='90' text-anchor='middle'>🌴</text></svg>" alt="Пальмы">
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%' height='100%' fill='%2348cae4'/><text x='50%' y='55%' font-size='90' text-anchor='middle'>✈️</text></svg>" alt="Самолет">
+  </div>
+</section>
+<footer>
+  <p>© 2026 Тур-агентство «Путешествие».</p>
+</footer>
+</body>
+</html>
